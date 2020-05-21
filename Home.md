@@ -1,4 +1,5 @@
 Welcome to the -Alex-James-Hislop-Documents- wiki!
+https://trello.com/c/7EwbLJEg/184-ajhd-earth-based
 
 My Name is Alex James Hislop. To understand this project I feel you need to hear a bit about my experiences as a Psychic-Medium. There are many different beliefs out there but imagine for a second that some of what I espouse here is the Truth, even if you don't hold similar viewpoints or beliefs as to what I describe, it could still merit looking at the information I present with a different lens especially considering the gravity if what I explain is real. My experiences based on Psychic Stimuli and spiritual conversation lead me to the conclusion that decent amount of what I write here is the Truth. 
 
