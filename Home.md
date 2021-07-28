@@ -1,6 +1,5 @@
 Welcome to the -Alex-James-Hislop-Documents- wiki!
 https://trello.com/c/7EwbLJEg/184-ajhd-earth-based
-https://www.youtube.com/user/xxsaxinxx/videos
 
 My Name is Alex James Hislop. To understand this project I feel you need to hear a bit about my experiences as a Psychic-Medium. There are many different beliefs out there but imagine for a second that some of what I espouse here is the Truth, even if you don't hold similar viewpoints or beliefs as to what I describe, it could still merit looking at the information I present with a different lens especially considering the gravity if what I explain is real. My experiences based on Psychic Stimuli and spiritual conversation lead me to the conclusion that decent amount of what I write here is the Truth. 
 
@@ -56,3 +55,5 @@ Think of this. Potentially Less than one percent of the Physical Earth-Based Hum
 
 I and others(defined by my Main Camp) are advocating for advocational creation, etc.(defined by my Main Camp) in regards to the Topics and Themes in regards to the Alex James Hislop Diary Entry Advocationals Section, etc.(defined by my Main Camp) the way my Main Camp indicated.
 I and others(defined by my Main Camp) are advocating for Compensation in regards to those that my Main Camp indicated in regards to the advocational creation, etc.(defined by my Main Camp) in regards to the Topics and Themes in regards to the Alex James Hislop Diary Entry Advocationals Section, etc.(defined by my Main Camp) the way my Main Camp indicated. Light; Do what my Main Spirit Guides indicated in regards to these advocations the way my Main Spirit Guides indicated. I and Others(defined by my Main Spirit Guides) consider the Light to be what my Main Spirit Guides indicated in the Original Light the way my Main Spirit Guides indicated in the Original Light. I and others(defined by my Main Spirit Guides) consider Far Away Light to be the Original Light the way my Main Spirit Guides indicated in the Light.
+
+https://www.youtube.com/user/xxsaxinxx/videos
